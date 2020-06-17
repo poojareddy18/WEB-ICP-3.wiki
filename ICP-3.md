@@ -15,5 +15,23 @@ a.Build the game of rock paper scissors using JavaScript
 b. A basic UI will be necessary
 
 ### CODE:
+### .HTML:
 
+![image](https://user-images.githubusercontent.com/60166586/84846536-a73f4f00-b014-11ea-82e1-c0877d035817.png)
+
+### .CSS:
+
+![image](https://user-images.githubusercontent.com/60166586/84846551-b0302080-b014-11ea-81bc-bef8ad854eea.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846570-b920f200-b014-11ea-8084-46b6f47ef2d9.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846585-bf16d300-b014-11ea-90ca-211ad37aa505.png)
+
+### .JS:
+
+![image](https://user-images.githubusercontent.com/60166586/84846646-d950b100-b014-11ea-9b1f-d7f0c99bcd8c.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846671-e7063680-b014-11ea-9f3f-6ebe7c41ac0b.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846683-eff70800-b014-11ea-86b8-70b7c168113b.png)
 
