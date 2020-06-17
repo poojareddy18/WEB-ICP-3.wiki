@@ -64,3 +64,9 @@ b. A basic UI will be necessary
 ![image](https://user-images.githubusercontent.com/60166586/84848102-2a15d900-b018-11ea-9143-3599f1e5da90.png)
 
 ![image](https://user-images.githubusercontent.com/60166586/84848115-30a45080-b018-11ea-969f-672f4d3bb108.png)
+
+### MINIMISE:
+
+![image](https://user-images.githubusercontent.com/60166586/84848226-647f7600-b018-11ea-929b-a5665853bbd5.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84848243-6b0ded80-b018-11ea-8f78-3a136f2eab45.png)
