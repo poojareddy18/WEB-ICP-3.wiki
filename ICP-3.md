@@ -49,4 +49,12 @@ b. A basic UI will be necessary
 
 ### CODE:
 
+![image](https://user-images.githubusercontent.com/60166586/84847954-d60af480-b017-11ea-90dc-327122d9e278.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84847964-dc996c00-b017-11ea-8eff-55ba9a8b10ca.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84847978-e4591080-b017-11ea-9997-008ec3478240.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84847993-ec18b500-b017-11ea-9773-71055014543d.png)
+
 ### OUTPUT:
