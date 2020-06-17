@@ -1,4 +1,9 @@
 #  Bootstrap, JavaScript
+
+### NAME : POOJA REDDY GOPU
+
+### ID : 16297702 
+
 ### Programming elements:
 Bootstrap, JavaScript
 
@@ -8,5 +13,7 @@ Bootstrap, JavaScript
 a.Build the game of rock paper scissors using JavaScript
 
 b. A basic UI will be necessary
+
+### CODE:
 
 
