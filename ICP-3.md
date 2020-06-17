@@ -35,3 +35,18 @@ b. A basic UI will be necessary
 
 ![image](https://user-images.githubusercontent.com/60166586/84846683-eff70800-b014-11ea-86b8-70b7c168113b.png)
 
+### OUTPUT:
+
+![image](https://user-images.githubusercontent.com/60166586/84846950-904d2c80-b015-11ea-9981-c1c76b959667.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846965-99d69480-b015-11ea-9642-5d7b0d8e41d1.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846974-a0fda280-b015-11ea-9d04-ab0e2b8933bf.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84846982-a955dd80-b015-11ea-9c15-4cc6d97375c3.png)
+
+### 2.RWD Task
+
+### CODE:
+
+### OUTPUT:
