@@ -58,3 +58,9 @@ b. A basic UI will be necessary
 ![image](https://user-images.githubusercontent.com/60166586/84847993-ec18b500-b017-11ea-9773-71055014543d.png)
 
 ### OUTPUT:
+
+![image](https://user-images.githubusercontent.com/60166586/84848092-22eecb00-b018-11ea-81f2-c9e50fed465e.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84848102-2a15d900-b018-11ea-9143-3599f1e5da90.png)
+
+![image](https://user-images.githubusercontent.com/60166586/84848115-30a45080-b018-11ea-969f-672f4d3bb108.png)
